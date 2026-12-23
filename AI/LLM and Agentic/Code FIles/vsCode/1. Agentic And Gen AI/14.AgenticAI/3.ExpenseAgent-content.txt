@@ -1,0 +1,8 @@
+{"role": "user", "content": " I spent 1,500 PKR on lunch today."}
+{"role": "assistant", "content": "You've spent 1,500 PKR on lunch today. I'll add this to your expense list.\n\nHere's your updated expense list:\n\n- Food: 1,500 PKR (lunch)\n\nWould you like to add any other expenses or categorize this expense differently?"}
+{"role": "user", "content": "I paid 800 PKR for petrol."}
+{"role": "assistant", "content": "You've spent 800 PKR on petrol. I'll add this to your expense list.\n\nHere's your updated expense list:\n\n- Food: 1,500 PKR (lunch)\n- Transport: 800 PKR (petrol)\n\nYour total transport expense is now 800 PKR.\n\nWould you like to add any other expenses or categorize these expenses differently?"}
+{"role": "user", "content": "I bought shoes for 5,000 PKR."}
+{"role": "assistant", "content": "You've spent 5,000 PKR on shoes. I'll add this to your expense list.\n\nHere's your updated expense list:\n\n- Food: 1,500 PKR (lunch)\n- Transport: 800 PKR (petrol)\n- Shopping: 5,000 PKR (shoes)\n\nYour total shopping expense is now 5,000 PKR.\n\nWould you like to add any other expenses or categorize these expenses differently?\n\nBy the way, would you like to know your total expenses so far?"}
+{"role": "user", "content": "What is my total spending?"}
+{"role": "assistant", "content": "To calculate your total spending, I'll add up the expenses:\n\n- Food: 1,500 PKR\n- Transport: 800 PKR\n- Shopping: 5,000 PKR\n\nTotal spending: 1,500 + 800 + 5,000 = 7,300 PKR\n\nSo, your total spending is 7,300 PKR.\n\nWould you like to add any other expenses or categorize these expenses differently?"}
