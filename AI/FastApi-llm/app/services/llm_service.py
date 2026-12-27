@@ -1,4 +1,3 @@
-
 from openai import OpenAI
 
 from app.core.config import (
@@ -17,7 +16,6 @@ client = OpenAI(
 )
 
 
-# Ask local LLM
 def ask_llm(question: str):
 
     response = client.chat.completions.create(
